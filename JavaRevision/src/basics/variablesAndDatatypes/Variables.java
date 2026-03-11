@@ -1,4 +1,4 @@
-package basics.variables;
+package basics.variablesAndDatatypes;
 
 public class Variables {
 	
